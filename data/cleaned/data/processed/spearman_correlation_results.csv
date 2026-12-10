@@ -1,0 +1,9 @@
+Environmental_variable,Quality_variable,Spearman_rho,p_value,n
+Temperature_change,Respiration_change,-0.2571428571428572,0.6227871720116619,6
+Temperature_change,Dry_matter_change,-0.48571428571428577,0.3287230320699708,6
+Temperature_change,Firmness_change,-0.2,0.7040000000000001,6
+Temperature_change,Diseases_change,-0.028571428571428574,0.9571545189504373,6
+VPD_change,Respiration_change,0.7714285714285715,0.07239650145772594,6
+VPD_change,Dry_matter_change,0.4285714285714286,0.3965014577259473,6
+VPD_change,Firmness_change,0.3142857142857143,0.5440932944606415,6
+VPD_change,Diseases_change,-0.3714285714285715,0.4684781341107872,6
